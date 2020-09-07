@@ -10,18 +10,18 @@
 
 | View | Popup |
 |----|----|
-| <img src ="https://user-images.githubusercontent.com/55953256/92352762-c6341580-f119-11ea-8f2b-6405a7861797.png" width="320" height="620"> | <img src ="" width="320" height="620"> |
+| <img src ="https://user-images.githubusercontent.com/55953256/92352762-c6341580-f119-11ea-8f2b-6405a7861797.png" width="320" height="620"> | <img src ="https://user-images.githubusercontent.com/55953256/92352825-ecf24c00-f119-11ea-9c97-b7bf06daf0fe.png" width="320" height="620"> |
 
 | FullScreen<br>(Viewを利用してライブラリ利用者が<br>実装する必要あり) |
 |----|
-| <img src ="" alt="NormalSelection" width="320" height="620">  |
+| <img src ="https://user-images.githubusercontent.com/55953256/92352843-f7144a80-f119-11ea-8d42-84badb24cbcf.png" alt="NormalSelection" width="320" height="620">  |
 
 ## テキストスタイル
 
-<img src ="https://ghe.fenrir-inc.com/storage/user/464/files/98753700-acb8-11ea-8023-066560e34220" width="320" height="600">   
-<img src ="https://ghe.fenrir-inc.com/storage/user/464/files/4b6f6300-abdb-11ea-8385-fec790dda5bc" width="320" height="600">
-<img src ="https://ghe.fenrir-inc.com/storage/user/464/files/a791b180-abf2-11ea-957d-c26311137db8" width="320" height="600"> 
-<img src ="https://ghe.fenrir-inc.com/storage/user/464/files/ed1bb080-acbe-11ea-8ce6-d8219b101889" width="320" height="600">
+<img src ="https://user-images.githubusercontent.com/55953256/92353071-7144cf00-f11a-11ea-88e4-6fead387f4c2.png" width="320" height="600">   
+<img src ="https://user-images.githubusercontent.com/55953256/92353074-76098300-f11a-11ea-96de-21561d1143b7.png" width="320" height="600">
+<img src ="https://user-images.githubusercontent.com/55953256/92353272-df899180-f11a-11ea-9ed4-837f9a816985.png" width="320" height="600"> 
+<img src ="https://user-images.githubusercontent.com/55953256/92353326-fe882380-f11a-11ea-8b52-7da238a2e81d.png" width="320" height="600">
 
 | スクショ | 項目名 | 対応パラメーター | デフォルト値 |
 ----|----|----|----
@@ -47,7 +47,7 @@
 |19| ボタンの色 | colorAccent | #FF4081 |
 
 ## 背景色
-<img src ="https://ghe.fenrir-inc.com/storage/user/464/files/8f886380-acc0-11ea-9b69-a851ded9945d" width="310" height="600">
+<img src ="" width="310" height="600">
 
 | スクショ | 項目名 | 対応パラメーター | デフォルト値 |
 ----|----|----|----
@@ -55,7 +55,7 @@
 |2| ヘッダーの背景色 | background | #4B0082 |
 
 ## パディング、マージン
-<img src ="https://ghe.fenrir-inc.com/storage/user/464/files/3969ef00-acc5-11ea-9caa-2257c59cde72" width="310" height="600">
+<img src ="" width="310" height="600">
 
 | 項目名 | 対応パラメータ | デフォルト値 | スクショ |
 ----|----|----|----
