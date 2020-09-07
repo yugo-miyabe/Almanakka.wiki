@@ -2,15 +2,15 @@
 
 | 機能名 | 概要 | スクショ |
 ----|----|----
-| 単一日付<br>選択 | 一つの日付を選択する | <img width="420" src="https://ghe.fenrir-inc.com/storage/user/464/files/c39bdb80-a738-11ea-9e93-e7672d2a2e25">|
-| 範囲日付<br>選択 | 日付を範囲選択する | <img width="420" src="https://ghe.fenrir-inc.com/storage/user/464/files/70765880-a739-11ea-8d75-738b8b74b0f2">|
+| 単一日付<br>選択 | 一つの日付を選択する | <img width="420" src="">|
+| 範囲日付<br>選択 | 日付を範囲選択する | <img width="420" src="">|
 | スクロール方向 | カレンダーのスクロール方向を<br>縦か横に指定する ||
 
 ## カレンダの種類
 
 | View | Popup |
 |----|----|
-| <img src ="https://ghe.fenrir-inc.com/storage/user/464/files/0dd58a80-a742-11ea-9e39-a3147e7d0d15" alt="NormalSelection" width="320" height="620"> | <img src ="https://ghe.fenrir-inc.com/storage/user/464/files/1ab4ef80-aa5c-11ea-95a0-12e57eabb36c" alt="DatePicker" width="320" height="620"> |
+| <img src ="" width="320" height="620"> | <img src ="" width="320" height="620"> |
 
 | FullScreen<br>(Viewを利用してライブラリ利用者が<br>実装する必要あり) |
 |----|
