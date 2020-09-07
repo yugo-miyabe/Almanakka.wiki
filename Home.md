@@ -47,7 +47,7 @@
 |19| ボタンの色 | colorAccent | #FF4081 |
 
 ## 背景色
-<img src ="" width="310" height="600">
+<img src ="https://user-images.githubusercontent.com/55953256/92353914-40fe3000-f11c-11ea-819c-46441ced8fc4.png" width="310" height="600">
 
 | スクショ | 項目名 | 対応パラメーター | デフォルト値 |
 ----|----|----|----
@@ -55,7 +55,7 @@
 |2| ヘッダーの背景色 | background | #4B0082 |
 
 ## パディング、マージン
-<img src ="" width="310" height="600">
+<img src ="https://user-images.githubusercontent.com/55953256/92353928-48253e00-f11c-11ea-834d-92a279e196fd.png" width="310" height="600">
 
 | 項目名 | 対応パラメータ | デフォルト値 | スクショ |
 ----|----|----|----
