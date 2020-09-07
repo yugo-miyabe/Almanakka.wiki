@@ -14,7 +14,7 @@
 
 | FullScreen<br>(Viewを利用してライブラリ利用者が<br>実装する必要あり) |
 |----|
-| <img src ="https://ghe.fenrir-inc.com/storage/user/464/files/0dd58a80-a742-11ea-9e39-a3147e7d0d15" alt="NormalSelection" width="320" height="620">  |
+| <img src ="" alt="NormalSelection" width="320" height="620">  |
 
 ## テキストスタイル
 
