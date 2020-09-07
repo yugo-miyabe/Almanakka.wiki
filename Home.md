@@ -10,7 +10,7 @@
 
 | View | Popup |
 |----|----|
-| <img src ="" width="320" height="620"> | <img src ="" width="320" height="620"> |
+| <img src ="https://user-images.githubusercontent.com/55953256/92352762-c6341580-f119-11ea-8f2b-6405a7861797.png" width="320" height="620"> | <img src ="" width="320" height="620"> |
 
 | FullScreen<br>(Viewを利用してライブラリ利用者が<br>実装する必要あり) |
 |----|
